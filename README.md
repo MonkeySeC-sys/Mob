@@ -4,7 +4,7 @@ A Production-Grade Exploit Development & System Vulnerability Research Framework
 ⚠️ Responsible Use Notice: This project is intended for educational research, penetration testing, and understanding attack vectors in computer systems. Use responsibly on systems you own or have explicit written authorization to test.
 
 📖 Overview
-Metasplit Framework provides a structured approach to developing exploit mechanisms with an emphasis on:
+Mob provides a structured approach to developing exploit mechanisms with an emphasis on:
 
 Modular Architecture: Clean separation between exploitation vectors, payload management, and execution control
 Production-Grade Code: Memory-safe patterns, proper error handling, and resource cleanup
