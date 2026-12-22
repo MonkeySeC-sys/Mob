@@ -1,4 +1,4 @@
-🔒 Metasplit Framework
+🔒 Mob
 A Production-Grade Exploit Development & System Vulnerability Research Framework
 
 ⚠️ Responsible Use Notice: This project is intended for educational research, penetration testing, and understanding attack vectors in computer systems. Use responsibly on systems you own or have explicit written authorization to test.
